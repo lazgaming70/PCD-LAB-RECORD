@@ -1,0 +1,5 @@
+int a 10
+float b 20.5
+char c x
+long d 16.68337
+String s "hello"
